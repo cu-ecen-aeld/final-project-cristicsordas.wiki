@@ -32,7 +32,7 @@ TBD: Detail any portion of the project leveraged from other coursework or using 
 
 **Source Code Organization**
 
-Buildroot Repository will be hosted 
+Buildroot Repository will be hosted at 
 git@github.com:cu-ecen-aeld/final-project-cristicsordas.git
 
 Application code will be hosted in in a repository at 
