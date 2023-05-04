@@ -27,10 +27,6 @@ TBD: Mention any open source project content you intend to use with the project,
 
 The controlling application will be based on the aesdsocket.
 
-**New Content**
-
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
-
 **Shared Material**
 
 TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
