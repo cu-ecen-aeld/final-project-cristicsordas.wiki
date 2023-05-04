@@ -44,4 +44,4 @@ Developed by Cristian Csordas
 
 **Schedule Page**
 
-TBD: Include link to shared schedule wiki page below.
+Please find the final project schedule 
