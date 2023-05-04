@@ -33,10 +33,10 @@ TBD: Detail any portion of the project leveraged from other coursework or using 
 **Source Code Organization**
 
 Buildroot Repository will be hosted at 
-[buildroot repository](https://git@github.com:cu-ecen-aeld/final-project-cristicsordas.git)
+[buildroot repository](https://github.com/cu-ecen-aeld/final-project-cristicsordas.git)
 
 Application code will be hosted in in a repository at 
-[application repository](https://git@github.com:cristicsordas/raspi_robot.git)
+[application repository](https://github.com/cristicsordas/raspi_robot.git)
 
 Team project members:
 
