@@ -44,4 +44,4 @@ Developed by Cristian Csordas
 
 **Schedule Page**
 
-Please find the final project schedule 
+[project schedule](https://github.com/cu-ecen-aeld/final-project-cristicsordas/wiki/Final-Project-Assignment-Schedule-Page)
