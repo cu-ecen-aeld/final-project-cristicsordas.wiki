@@ -38,7 +38,7 @@ Buildroot Repository will be hosted at
 Application code will be hosted in in a repository at 
 [application repository](https://github.com/cristicsordas/raspi_robot.git)
 
-Team project members:
+**Team project members:**
 
 Cristian Csordas
 
