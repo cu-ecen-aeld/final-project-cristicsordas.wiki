@@ -40,7 +40,7 @@ Application code will be hosted in in a repository at
 
 Team project members:
 
-Developed by Cristian Csordas
+Cristian Csordas
 
 **Schedule Page**
 
