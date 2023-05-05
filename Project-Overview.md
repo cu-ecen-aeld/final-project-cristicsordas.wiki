@@ -8,7 +8,7 @@ Develop an application based on the aesdsocket server and the corresponding driv
 moving the car, ...). Following the model of real car messages the application should handle communication messages in the format ID, PDU.
 
 A client should be able to create use-case actions by sending different commands to the robot.
-The real scope is to extend the actions by implementing different drivers (GPIO configuration, motor and light control through PWM values, ... ) for the raspberry pi linux kernel. 
+The real scope is to extend the actions by implementing drivers (GPIO configuration, motor and light control through PWM values, ... ) for the raspberry pi linux kernel. 
 
 The design diagram will be updated during the development
 
