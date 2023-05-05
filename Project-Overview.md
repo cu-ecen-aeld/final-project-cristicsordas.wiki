@@ -10,6 +10,8 @@ moving the car, ...). Following the model of real car messages the application s
 A client should be able to create use-case actions by sending different commands to the robot.
 The real scope is to extend the actions by implementing different drivers (GPIO configuration, motor and light control through PWM values, ... ) for the raspberry pi linux kernel. 
 
+The design diagram will be updated during the development
+
 **Target Build System**
 
 Buildroot
@@ -22,6 +24,8 @@ Raspberry Pi 4B, 64 Bit, 4WD Smart Car for Raspberry Pi
 
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
 
+This will be updated during the development
+
 **Previously Discussed Content**
 
 The controlling application will be based on the aesdsocket.
@@ -29,6 +33,8 @@ The controlling application will be based on the aesdsocket.
 **Shared Material**
 
 TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+
+This will be updated during the development
 
 **Source Code Organization**
 
