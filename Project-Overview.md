@@ -14,7 +14,7 @@ The message has the format:
 
 |ID|Action|PDU|
 
-This is an example for moving forward the car:
+This is an example for moving the left wheel of the car:
 
 1 2 0 2000
 
