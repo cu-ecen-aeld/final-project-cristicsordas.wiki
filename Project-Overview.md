@@ -9,6 +9,8 @@ moving the car, ...). Following the model of real car messages the application s
 
 A client should be able to create use-case actions by sending different commands to the robot.
 The real scope is to extend the actions by implementing drivers (GPIO configuration, motor and light control through PWM values, ... ) for the raspberry pi linux kernel. 
+The message has the format:
+|ID|Action|PDU|
 
 The design diagram will be updated during the development
 
