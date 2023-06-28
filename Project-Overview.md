@@ -12,7 +12,7 @@ The real scope is to extend the actions by implementing drivers (GPIO configurat
 
 The message has the format:
 
-|ID|Action|PDU|
+| ID | PDU |
 
 This is an example for moving the left wheel of the car:
 
@@ -20,7 +20,9 @@ This is an example for moving the left wheel of the car:
 
 where:
 
-* 1 - Message ID
+* 1 - the Message 1 means move the wheels of the car   
+
+The PDU in this case has the following meaning:
 * 2 - the action : move the left wheel of the car
 * 0 - Forward ( 1 is for Backward)
 * 2000 - pwm value, it can be increased for having mor speed
