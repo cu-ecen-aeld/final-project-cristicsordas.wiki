@@ -25,7 +25,7 @@ where:
 The PDU in this case has the following meaning:
 * 2 - the action : move the left wheel of the car
 * 0 - Farword ( 1 is for Backward)
-* 2000 - pwm value, it can be increased for having mor speed
+* 2000 - pwm value, it can be increased for having more speed
 
 
 
