@@ -11,7 +11,19 @@ A client should be able to create use-case actions by sending different commands
 The real scope is to extend the actions by implementing drivers (GPIO configuration, motor and light control through PWM values, ... ) for the raspberry pi linux kernel. 
 
 The message has the format:
+
 |ID|Action|PDU|
+
+This is an example for moving forward the car:
+
+1 2 0 2000
+
+where:
+1 - Message ID
+2 - the action : move the left wheel of the car
+0 - Forward ( 1 is be for Backward)
+2000 - pwm value, it can be increased for having mor speed
+
 
 The design diagram will be updated during the development
 
