@@ -4,8 +4,8 @@
 Basic controlling of the 4WD SmartCar for Raspberry Pi developed by Freenove (www.freenove.com).
 
 Goals: 
-Develop an application based on the aesdsocket server and the corresponding drivers for controlling the robot (turning the lights on/off,
-moving the car, ...). Following the model of real car messages the application should handle communication messages in the format ID, PDU.
+Develop an application based on the aesdsocket server and the corresponding drivers for controlling the robot (find obstacles,
+move the car, ...). Following the model of real car messages the application should handle communication messages in the format ID, PDU.
 
 A client should be able to create use-case actions by sending different commands to the robot.
 The real scope is to extend the actions by implementing drivers (GPIO configuration, motor and light control through PWM values, ... ) for the raspberry pi linux kernel. 
