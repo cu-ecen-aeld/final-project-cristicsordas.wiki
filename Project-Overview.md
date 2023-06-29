@@ -57,10 +57,10 @@ For the driver development I used as example code from these sources:
 
 **Source Code Organization**
 
-Buildroot Repository will be hosted at 
+Buildroot Repository is hosted at 
 [buildroot repository](https://github.com/cu-ecen-aeld/final-project-cristicsordas.git)
 
-Application code will be hosted in in a repository at 
+Application code is hosted in the repository at 
 [application repository](https://github.com/cristicsordas/raspi_robot.git)
 
 **Team project members:**
