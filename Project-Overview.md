@@ -20,7 +20,7 @@ This is an example for moving the left wheel of the car:
 
 where:
 
-* 1 - the Message 1 means move the wheels of the car   
+* 1 - the Message "1" means move the wheels of the car   
 
 The PDU in this case has the following meaning:
 * 2 - the action : move the left wheel of the car
