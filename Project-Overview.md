@@ -47,13 +47,13 @@ This will be updated during the development
 
 **Previously Discussed Content**
 
-The controlling application will be based on the aesdsocket.
+The controlling application is based on the aesdsocket.
 
 **Shared Material**
 
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
-
-This will be updated during the development
+For the driver development I used as example code from these sources:
+* https://github.com/ALIBERA/linux_raspberrypi_book.git (the book "Linux Driver Development with Raspverry PI" from Alberto Liberal)
+* for the PCA9685 https://github.com/barulicm/PiPCA9685.git
 
 **Source Code Organization**
 
