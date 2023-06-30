@@ -29,7 +29,7 @@ The PDU in this case has the following meaning:
 
 
 
-The design diagram will be updated during the development
+![](https://github.com/cristicsordas/raspi_robot/blob/main/doc/diagram.png)
 
 **Target Build System**
 
