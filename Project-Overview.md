@@ -69,4 +69,4 @@ Cristian Csordas
 
 **Schedule Page**
 
-[project schedule](https://github.com/cu-ecen-aeld/final-project-cristicsordas/wiki/Final-Project-Assignment-Schedule-Page)
+[project schedule](https://github.com/users/cristicsordas/projects/2)
