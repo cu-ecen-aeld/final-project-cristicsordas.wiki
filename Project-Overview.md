@@ -29,7 +29,7 @@ The PDU in this case has the following meaning:
 
 
 
-![](https://github.com/cristicsordas/raspi_robot/blob/main/doc/diagram.png)
+![](https://github.com/cristicsordas/raspi_robot/blob/main/doc/diagram2.png)
 
 **Target Build System**
 
