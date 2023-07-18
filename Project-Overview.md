@@ -40,9 +40,9 @@ Buildroot
 Raspberry Pi 4B, 64 Bit, 4WD Smart Car for Raspberry Pi
 
 **Open Source Projects Used**
+
 No open source projects used 
 
-This will be updated during the development
 
 **Previously Discussed Content**
 
@@ -50,7 +50,7 @@ The controlling application is based on the aesdsocket.
 
 **Shared Material**
 
-For the driver development I used as example code from these sources:
+For the driver development I used examples from these sources:
 * https://github.com/ALIBERA/linux_raspberrypi_book.git (the book "Linux Driver Development with Raspberry PI" from Alberto Liberal)
 * for the PCA9685 https://github.com/barulicm/PiPCA9685.git
 * the examples written in python delivered by Freenove https://github.com/Freenove/Freenove_4WD_Smart_Car_Kit_for_Raspberry_Pi/tree/master/Code
