@@ -40,8 +40,7 @@ Buildroot
 Raspberry Pi 4B, 64 Bit, 4WD Smart Car for Raspberry Pi
 
 **Open Source Projects Used**
-
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+No open source projects used 
 
 This will be updated during the development
 
