@@ -54,7 +54,7 @@ The controlling application is based on the aesdsocket.
 For the driver development I used as example code from these sources:
 * https://github.com/ALIBERA/linux_raspberrypi_book.git (the book "Linux Driver Development with Raspberry PI" from Alberto Liberal)
 * for the PCA9685 https://github.com/barulicm/PiPCA9685.git
-* the examples written in python delivered by Freenove https://github.com/Freenove/Freenove_4WD_Smart_Car_Kit_for_Raspberry_Pi
+* the examples written in python delivered by Freenove https://github.com/Freenove/Freenove_4WD_Smart_Car_Kit_for_Raspberry_Pi/tree/master/Code
 
 **Source Code Organization**
 
