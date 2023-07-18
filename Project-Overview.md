@@ -71,3 +71,17 @@ Cristian Csordas
 **Schedule Page**
 
 [project schedule](https://github.com/users/cristicsordas/projects/2)
+
+**How To**
+
+For testing the project you need to follow these steps:
+* checkout the buildroot repository
+* Update the file base_external/post_buid/wpa_supplicant.conf with the credential of your wifi router
+* build the linux image with the build.sh script
+* insert the sdcard into the pc and flash it with the command:
+ sudo dd if=buildroot/output/images/sdcard.img of=/dev/sdb conv=fdatasync bs=1M
+* checkout the application
+* for testing the motor run the script "python main.py --app=motor --ip_address=... --port=9000 --file_name=test_car". 
+Use the ip address of the raspberry pi
+* for testing the motor-light run the script: "python main.py --app=light --ip_address=... --port=9000". 
+  
