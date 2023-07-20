@@ -71,6 +71,10 @@ Cristian Csordas
 
 [project schedule](https://github.com/users/cristicsordas/projects/2)
 
+**Video outline page**
+
+[https://github.com/cu-ecen-aeld/final-project-cristicsordas/wiki/Video-Outline](https://github.com/cu-ecen-aeld/final-project-cristicsordas/wiki/Video-Outline)
+
 **How To**
 
 For testing the project you need to follow these steps:
